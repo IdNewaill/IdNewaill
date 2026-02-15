@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there 👋 I'm IdNewaill !
+I'm a young developper who is continuously searching for new adventures !
 
-<!--
-**IdNewaill/IdNewaill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Languages that I know
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Web          | Apps           | BD         | Other            |
+|--------------|----------------|------------|------------------|
+| Html 5       | Kotlin         | MySql      | Wireshark        |
+| Css 3        | Goland         | MongoDB    | Git              |
+| Javascript   | Lua            | Oracle     | Disassembler     |
+| Typescript   | Android Studio |            |                  |
+| Php          |                |            |                  |
+| CodeIgniter4 |                |            |                  |
+| Python       |                |            |                  |
